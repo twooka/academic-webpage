@@ -84,7 +84,7 @@ const PUBLICATIONS = [
     field:     "Harmonic Analysis/Quantum Chaos",
     coauthors: ["Leonardo Franchi"],
     arxiv:     "2607.11534",
-    journal:   "in peer review at IMRN",
+    journal:   "Accepted at IMRN",
     month:     7,
     year:      2026,
   },
