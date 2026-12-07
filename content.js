@@ -28,7 +28,7 @@ const SITE = {
 
     In december '26 I will be visiting NYU Courant Institute of Mathematical Sciences.
 
-    My main interests lie in Analysis, nonlinear partial differential equations, and Quantum Chaos theory.
+    My main interests lie in Harmonic Analysis and its interactions with nonlinear partial differential equations, incidence geometry, and Quantum Chaos.
   `,
 
   contact: {
@@ -84,7 +84,7 @@ const PUBLICATIONS = [
     field:     "Harmonic Analysis/Quantum Chaos",
     coauthors: ["Leonardo Franchi"],
     arxiv:     "2607.11534",
-    journal:   "Accepted at IMRN",
+    journal:   "To appear in IMRN",
     month:     7,
     year:      2026,
   },
@@ -185,6 +185,12 @@ const CV = {
       title: "Visits",
       items: [
         // e.g. { when: "Apr – Jun 2026", what: "Universitat de València", where: "Valencia, Spain", details: "..." }
+        {
+          when: "Nov - Dec 2026", // dates of the stay
+          what: "NYU: Courant Institute of Mathematical Sciences",
+          where: "New York, USA",
+          details: "hosted by Alex Cohen.",
+        },
         {
           when: "Apr - Aug 2026", // dates of the stay
           what: "Universitat de València",
