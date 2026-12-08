@@ -4,6 +4,8 @@
  * =====================================================================
  *  Edit the values below and reload the page.
  *  - Empty fields ("" or []) are simply not shown on the site.
+ *  - After updating publications or CV data, run `node generate-static.js` to
+ *    refresh the crawlable HTML fallback in publications.html and cv.html.
  *  - Text may contain simple HTML, e.g. <a href="...">a link</a>, <em>italic</em>.
  *  - Put your photo in img/ and files (CV, papers, slides...) in files/.
  */
