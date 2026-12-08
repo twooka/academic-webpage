@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.eleves.ens.fr/home/vbadalucco/sitemap.xml
