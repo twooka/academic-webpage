@@ -71,6 +71,16 @@ const SITE = {
  */
 const PUBLICATIONS = [
   {
+    title:     String.raw`A simple proof of the fractal uncertainty principle over $\mathbb{R}^d$`,
+    abstract:  String.raw`We give an elementary proof of Cohen's fractal uncertainty principle in higher dimensions.`,
+    field:     "Harmonic Analysis/Quantum Chaos",
+    coauthors: ["Leonardo Franchi"],
+    arxiv:     "2612.35433",
+    journal:   "Preprint",
+    month:     12,
+    year:      2026,
+  },
+  {
     title:     String.raw`Existence and uniqueness of radial bound states with prescribed number of nodes for nonlinear dispersive equations on spherically symmetric manifolds`,
     abstract:  String.raw`Standing waves $e^{i\omega t}u(x)$ of nonlinear dispersive equations, such as the nonlinear Schr\"odinger and Klein--Gordon equations, have a profile $u$ that solves the semilinear elliptic equation $\Delta u+f(u)=0$. We prove the existence of radial bound states with a prescribed number of nodal surfaces for this equation on a large class of spherically symmetric manifolds and for a broad class of nonlinearities $f$. Under further assumptions on the metric, we prove uniqueness of such bound states for the model nonlinearity $f(u)=|u|^{p-1}u-u$. Both existence and uniqueness results apply to the hyperbolic spaces $\mathbb{H}^n_\lambda$ of any curvature $-\lambda^2$ and dimension $n\geq 3$, and to some manifolds with a singularity at the origin.`,
     field:     "PDE",
@@ -86,7 +96,7 @@ const PUBLICATIONS = [
     field:     "Harmonic Analysis/Quantum Chaos",
     coauthors: ["Leonardo Franchi"],
     arxiv:     "2607.11534",
-    journal:   "To appear in IMRN",
+    journal:   "IMRN, Volume 2026, Issue 24, December 2026",
     month:     7,
     year:      2026,
   },
